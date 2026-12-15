@@ -1,0 +1,472 @@
+{
+  "guides": [
+    {
+      "guestName": "리글 나이트버그",
+      "foodPlans": [
+        { "foodName": "허물 볶음", "extraIngredientNames": ["벌꿀"], "requiredFoodTagNames": ["단 맛", "이상함"] },
+        { "foodName": "허물 볶음", "extraIngredientNames": ["소고기"], "requiredFoodTagName": "육류" },
+        { "foodName": "돈가스 덮밥", "extraIngredientNames": ["계란"], "requiredFoodTagName": "날 것" },
+        { "foodName": "돈가스 덮밥", "extraIngredientNames": ["벌꿀"], "requiredFoodTagName": "단 맛" },
+        { "foodName": "돈가스 덮밥", "extraIngredientNames": ["매미 허물"], "requiredFoodTagName": "이상함" },
+        { "foodName": "돈가스 덮밥", "requiredFoodTagName": "육류" }
+      ],
+      "beverageNames": ["치", "과일 하이볼", "과일 사와"]
+    },
+    {
+      "guestName": "첸",
+      "foodPlans": [
+        { "foodName": "돼지고기 송어 구이", "extraIngredientNames": ["벌꿀"], "requiredFoodTagNames": ["구이류", "수산물", "육류", "단 맛"] },
+        { "foodName": "장어 튀김", "extraIngredientNames": ["벌꿀"], "requiredFoodTagName": "기름짐" },
+        { "foodName": "돼지고기 송어 구이", "requiredFoodTagNames": ["구이류", "수산물", "육류"] },
+        { "foodName": "장어 튀김", "extraIngredientNames": ["벌꿀"], "requiredFoodTagName": "단 맛" },
+        { "foodName": "장어 튀김", "requiredFoodTagName": "기름짐" }
+      ],
+      "beverageNames": ["과일 하이볼", "과일 사와", "치"]
+    },
+    {
+      "guestName": "루미아",
+      "foodPlans": [
+        { "foodName": "장어 튀김", "extraIngredientNames": ["매미 허물"], "requiredFoodTagNames": ["이상함", "시그니처"] },
+        { "foodName": "돈가스 덮밥", "extraIngredientNames": ["계란"], "requiredFoodTagName": "날 것" },
+        { "foodName": "돈가스 덮밥", "requiredFoodTagNames": ["육류", "배부름"] },
+        { "foodName": "돈가스 덮밥", "extraIngredientNames": ["매미 허물"], "requiredFoodTagName": "이상함" },
+        { "foodName": "돈가스 덮밥", "extraIngredientNames": ["칠성장어"], "requiredFoodTagName": "시그니처" }
+      ],
+      "beverageNames": ["치"]
+    },
+    {
+      "guestName": "하쿠레이 레이무",
+      "foodPlans": [
+        { "foodName": "앵화낙설", "extraIngredientNames": ["벌꿀"], "requiredFoodTagNames": ["단 맛", "고급"] },
+        { "foodName": "곰 발바닥", "extraIngredientNames": ["벌꿀"], "requiredFoodTagName": "불가사의함" },
+        { "foodName": "주먹밥", "extraIngredientNames": ["벌꿀"], "requiredFoodTagName": "단 맛" },
+        { "foodName": "주먹밥", "extraIngredientNames": ["호박"], "requiredFoodTagName": "배부름" },
+        { "foodName": "주먹밥", "requiredFoodTagName": "저가" },
+        { "foodName": "주먹밥", "extraIngredientNames": ["연어"], "requiredFoodTagName": "고급" },
+        { "foodName": "주먹밥", "extraIngredientNames": ["우담바라"], "requiredFoodTagName": "불가사의함" }
+      ],
+      "beverageNames": ["겨울꿀술", "옥로", "매실주", "라무네", "우유", "자몽 주스"]
+    },
+    {
+      "guestName": "키리사메 마리사",
+      "foodPlans": [
+        { "foodName": "백설", "requiredFoodTagName": "일식" },
+        { "foodName": "백설", "extraIngredientNames": ["버섯"], "requiredFoodTagName": "균류" },
+        { "foodName": "우담화 떡", "requiredFoodTagName": "전설적" },
+        { "foodName": "사냥꾼 만찬", "requiredFoodTagNames": ["따뜻함", "기름짐"] },
+        { "foodName": "유부", "requiredFoodTagNames": ["일식", "기름짐"] },
+        { "foodName": "유부", "extraIngredientNames": ["송로버섯"], "requiredFoodTagName": "전설적" },
+        { "foodName": "버섯 구이", "requiredFoodTagNames": ["균류", "따뜻함"] },
+        { "foodName": "버섯 구이", "extraIngredientNames": ["송로버섯"], "requiredFoodTagName": "전설적" }
+      ],
+      "beverageNames": ["스칼렛 데블", "겨울꿀술", "초 ZUN 맥주", "과일 하이볼", "과일 사와", "치"]
+    },
+    {
+      "guestName": "히에다노 아큐",
+      "foodPlans": [
+        { "foodName": "백설", "requiredFoodTagNames": ["일식", "고급"] },
+        { "foodName": "은행 조림", "extraIngredientNames": ["벌꿀"], "requiredFoodTagNames": ["단 맛", "문화적"] },
+        { "foodName": "두부 된장국", "requiredFoodTagNames": ["담백함", "국류"] },
+        { "foodName": "은행 조림", "requiredFoodTagNames": ["단 맛", "문화적"] },
+        { "foodName": "두부 된장국", "requiredFoodTagName": "일식" },
+        { "foodName": "두부 된장국", "extraIngredientNames": ["연어"], "requiredFoodTagName": "고급" }
+      ],
+      "beverageNames": ["일월성", "참새의 술", "수달의 향연"]
+    },
+    {
+      "guestName": "카미시라사와 케이네",
+      "foodPlans": [
+        { "foodName": "은행 조림", "extraIngredientNames": ["벌꿀"], "requiredFoodTagNames": ["중식", "문화적", "채식"] },
+        { "foodName": "은행 조림", "requiredFoodTagNames": ["중식", "문화적", "채식"] },
+        { "foodName": "두부 된장국", "requiredFoodTagNames": ["일식", "담백함", "가정식", "채식"] }
+      ],
+      "beverageNames": ["매실주", "과일 사와", "일월성", "치", "수달의 향연"]
+    },
+    {
+      "guestName": "이바라키 카센",
+      "foodPlans": [
+        { "foodName": "백설", "extraIngredientNames": ["무"], "requiredFoodTagNames": ["술과 어울림", "일식", "문화적"] },
+        { "foodName": "두부 된장국", "requiredFoodTagNames": ["가정식", "일식"] },
+        { "foodName": "은행 조림", "extraIngredientNames": ["무"], "requiredFoodTagName": "술과 어울림" },
+        { "foodName": "은행 조림", "requiredFoodTagName": "문화적" }
+      ],
+      "beverageNames": ["일월성", "겨울꿀술", "수달의 향연"]
+    },
+    {
+      "guestName": "모리치카 린노스케",
+      "foodPlans": [
+        { "foodName": "돈코츠 라멘", "extraIngredientNames": ["계란", "양파"], "requiredFoodTagNames": ["가정식", "배부름", "신선함"] },
+        { "foodName": "주먹밥", "extraIngredientNames": ["양파"], "requiredFoodTagNames": ["가정식", "배부름", "신선함"] }
+      ],
+      "beverageNames": ["초 ZUN 맥주", "과일 사와", "신의 보리삭"]
+    },
+    {
+      "guestName": "이나바 테위",
+      "foodPlans": [
+        { "foodName": "우담화 떡", "requiredFoodTagNames": ["몽환적", "전설적", "단 맛"] },
+        { "foodName": "복숭아꽃 스프", "requiredFoodTagName": "시원함" },
+        { "foodName": "냉두부", "requiredFoodTagNames": ["작음", "시원함"] }
+      ],
+      "beverageNames": ["과일 하이볼", "과일 사와", "자몽 주스"]
+    },
+    {
+      "guestName": "이부키 스이카",
+      "foodPlans": [
+        { "foodName": "고깃국", "requiredFoodTagNames": ["육류", "힘이 넘침"] },
+        { "foodName": "앵화낙설", "requiredFoodTagNames": ["일식", "작음"] },
+        { "foodName": "앵화낙설", "extraIngredientNames": ["무"], "requiredFoodTagName": "술과 어울림" }
+      ],
+      "beverageNames": ["텐구오도리"]
+    },
+    {
+      "guestName": "히나나위 텐시",
+      "foodPlans": [
+        { "foodName": "우담화 떡", "requiredFoodTagNames": ["고가", "전설적", "사진빨을 받음", "단 맛"] },
+        { "foodName": "복숭아꽃 스프", "requiredFoodTagNames": ["과일맛", "채식"] },
+        { "foodName": "야채 샐러드", "extraIngredientNames": ["벌꿀"], "requiredFoodTagName": "담백함" },
+        { "foodName": "순무 조각꽃", "requiredFoodTagNames": ["채식", "담백함", "사진빨을 받음"] },
+        { "foodName": "순무 조각꽃", "extraIngredientOptions": [["복숭아"], ["포도"]], "requiredFoodTagName": "과일맛" },
+        { "foodName": "순무 조각꽃", "extraIngredientNames": ["벌꿀"], "requiredFoodTagName": "단 맛" }
+      ],
+      "beverageNames": ["갓파더", "아카츠키", "불쥐의 웃옷", "네그로니", "카제하후리"]
+    },
+    {
+      "guestName": "치르노",
+      "foodPlans": [
+        { "foodName": "순무 조각꽃", "requiredFoodTagNames": ["시원함", "사진빨을 받음"] },
+        { "foodName": "순무 조각꽃", "extraIngredientNames": ["벌꿀"], "requiredFoodTagName": "단 맛" },
+        { "foodName": "순무 조각꽃", "extraIngredientNames": ["매미 허물"], "requiredFoodTagName": "이상함" }
+      ],
+      "beverageNames": ["과일 하이볼", "과일 사와"]
+    },
+    {
+      "guestName": "홍 메이링",
+      "foodPlans": [
+        { "foodName": "고기 볶음", "requiredFoodTagName": "중식" },
+        { "foodName": "고깃국", "requiredFoodTagNames": ["힘이 넘침", "육류"] },
+        { "foodName": "고깃국", "extraIngredientNames": ["호박"], "requiredFoodTagName": "배부름" }
+      ],
+      "beverageNames": ["커피", "홍마관 홍차", "겨울꿀술", "옥로"]
+    },
+    {
+      "guestName": "파츄리 널릿지",
+      "foodPlans": [
+        { "foodName": "순무 조각꽃", "extraIngredientNames": ["크림"], "requiredFoodTagNames": ["양식", "단 맛"] },
+        { "foodName": "순무 조각꽃", "requiredFoodTagName": "사진빨을 받음" },
+        { "foodName": "순무 조각꽃", "extraIngredientNames": ["연어"], "requiredFoodTagName": "고급" },
+        { "foodName": "순무 조각꽃", "extraIngredientOptions": [["쌍연꽃"], ["우담바라"]], "requiredFoodTagName": "몽환적" }
+      ],
+      "beverageNames": ["치", "매실주"]
+    },
+    {
+      "guestName": "레밀리아 스칼렛",
+      "foodPlans": [
+        { "foodName": "머핀", "requiredFoodTagNames": ["단 맛", "양식"] },
+        { "foodName": "머핀", "extraIngredientNames": ["계란"], "requiredFoodTagName": "날 것" },
+        { "foodName": "머핀", "extraIngredientNames": ["연어"], "requiredFoodTagName": "고급" }
+      ],
+      "beverageNames": ["과일 하이볼", "갓파더"]
+    },
+    {
+      "guestName": "호라이산 카구야",
+      "foodPlans": [
+        { "foodName": "백설", "requiredFoodTagNames": ["일식", "문화적"] },
+        { "foodName": "백설", "extraIngredientNames": ["우담바라"], "requiredFoodTagName": "전설적" },
+        { "foodName": "백설", "extraIngredientNames": ["월광초"], "requiredFoodTagName": "불가사의함" }
+      ],
+      "beverageNames": ["보름전야", "카제하후리"]
+    },
+    {
+      "guestName": "후지와라노 모코우",
+      "foodPlans": [
+        { "foodName": "생선찜", "requiredFoodTagNames": ["따뜻함", "매움", "달아오름"] },
+        { "foodName": "생선찜", "extraIngredientNames": ["복숭아"], "requiredFoodTagName": "과일맛" }
+      ],
+      "beverageNames": ["과일 사와", "치"]
+    },
+    {
+      "guestName": "앨리스 마가트로이드",
+      "foodPlans": [
+        { "foodNames": ["물만두", "탕위안"], "requiredFoodTagNames": ["가정식", "문화적"] },
+        { "foodNames": ["물만두", "탕위안"], "extraIngredientNames": ["크림"], "requiredFoodTagNames": ["양식", "단 맛"] },
+        { "foodNames": ["물만두", "탕위안"], "extraIngredientNames": ["연어"], "requiredFoodTagName": "고급" }
+      ],
+      "beverageNames": ["과일 하이볼", "라무네", "코메이지 아이스크림"]
+    },
+    {
+      "guestName": "야타데라 나루미",
+      "foodPlans": [
+        { "foodNames": ["탕위안", "물만두"], "extraIngredientNames": ["두부"], "requiredFoodTagName": "담백함" },
+        { "foodNames": ["탕위안", "물만두"], "extraIngredientNames": ["송로버섯"], "requiredFoodTagName": "산의 일미" },
+        { "foodNames": ["탕위안", "물만두"], "requiredFoodTagName": "문화적" },
+        { "foodName": "비밀의 버섯탕", "requiredFoodTagNames": ["특산물", "일식"] }
+      ],
+      "beverageNames": ["다이긴죠", "일월성", "겨울꿀술"]
+    },
+    {
+      "guestName": "카와시로 니토리",
+      "foodPlans": [
+        { "foodName": "장어 튀김", "extraIngredientNames": ["블랙솔트"], "requiredFoodTagName": "짠 맛" },
+        { "foodName": "장어 튀김", "extraIngredientNames": ["연어"], "requiredFoodTagName": "고급" },
+        { "foodName": "장어 튀김", "extraIngredientNames": ["매미 허물"], "requiredFoodTagName": "이상함" },
+        { "foodName": "장어 튀김", "extraIngredientNames": ["무"], "requiredFoodTagName": "술과 어울림" },
+        { "foodName": "장어 튀김", "requiredFoodTagNames": ["수산물", "시그니처"] }
+      ],
+      "beverageNames": ["일월성", "텐구오도리"]
+    },
+    {
+      "guestName": "이누바시리 모미지",
+      "foodPlans": [
+        { "foodName": "고기 볶음", "extraIngredientNames": ["송로버섯"], "requiredFoodTagName": "산의 일미" },
+        { "foodName": "고기 볶음", "requiredFoodTagNames": ["육류", "기름짐", "술과 어울림"] },
+        { "foodName": "고기 볶음", "extraIngredientOptions": [["돼지고기", "돼지고기", "돼지고기"], ["소고기", "소고기"]], "requiredFoodTagName": "대량" }
+      ],
+      "beverageNames": ["일월성", "텐구오도리"]
+    },
+    {
+      "guestName": "코치야 사나에",
+      "foodPlans": [
+        { "foodName": "두부 된장국", "requiredFoodTagNames": ["일식", "가정식"] },
+        { "foodName": "두부 된장국", "extraIngredientNames": ["은행"], "requiredFoodTagName": "사진빨을 받음" },
+        { "foodName": "두부 된장국", "extraIngredientNames": ["벌꿀"], "requiredFoodTagName": "단 맛" },
+        { "foodName": "두부 된장국", "extraIngredientOptions": [["월광초"], ["쌍연꽃"], ["우담바라"]], "requiredFoodTagName": "몽환적" }
+      ],
+      "beverageNames": ["치", "케다마 레몬티", "과일 하이볼", "과일 사와", "코메이지 아이스크림", "다이긴죠"]
+    },
+    {
+      "guestName": "쿠로다니 야마메",
+      "foodPlans": [
+        { "foodName": "앵화낙설", "extraIngredientNames": ["양파"], "requiredFoodTagName": "신선함" },
+        { "foodName": "앵화낙설", "extraIngredientNames": ["벌꿀"], "requiredFoodTagName": "단 맛" },
+        { "foodName": "앵화낙설", "extraIngredientNames": ["매미 허물"], "requiredFoodTagName": "이상함" },
+        { "foodName": "앵화낙설", "requiredFoodTagName": "사진빨을 받음" },
+        { "foodName": "앵화낙설", "extraIngredientNames": ["계란"], "requiredFoodTagName": "날 것" }
+      ],
+      "beverageNames": ["초 ZUN 맥주", "다이긴죠", "과일 하이볼", "과일 사와", "치"]
+    },
+    {
+      "guestName": "미즈하시 파르시",
+      "foodPlans": [
+        { "foodName": "수제 멸치 볶음", "extraIngredientNames": ["레몬"], "requiredFoodTagNames": ["새콤함", "과일맛"] },
+        { "foodName": "수제 멸치 볶음", "requiredFoodTagNames": ["짠 맛", "신선함"] },
+        { "foodName": "수제 멸치 볶음", "extraIngredientNames": ["고추"], "requiredFoodTagName": "매움" },
+        { "foodName": "수제 멸치 볶음", "extraIngredientOptions": [["돼지고기"], ["소고기"], ["멧돼지 고기"]], "requiredFoodTagName": "육류" }
+      ],
+      "beverageNames": ["커피", "일월성", "치"]
+    },
+    {
+      "guestName": "호시구마 유기",
+      "foodPlans": [
+        { "foodName": "불사조", "requiredFoodTagNames": ["전설적", "달아오름", "대량"] },
+        { "foodName": "거인 계란말이", "requiredFoodTagNames": ["일식", "힘이 넘침"] },
+        { "foodName": "완자조림", "requiredFoodTagNames": ["술과 어울림", "시그니처"] }
+      ],
+      "beverageNames": ["텐구오도리", "갓파더", "귀살주", "다이긴죠", "초 ZUN 맥주"]
+    },
+    {
+      "guestName": "코메이지 사토리",
+      "foodPlans": [
+        { "foodName": "냉두부", "requiredFoodTagNames": ["작음", "가정식"] },
+        { "foodName": "거인 계란말이", "requiredFoodTagName": "힘이 넘침" },
+        { "foodName": "벚꽃 푸딩", "requiredFoodTagName": "특산물" },
+        { "foodName": "우담화 떡", "requiredFoodTagNames": ["몽환적", "단 맛"] }
+      ],
+      "beverageNames": ["케다마 레몬티", "아포가토", "커피", "홍마관 홍차", "라무네", "문 로켓", "캇식스", "치"]
+    },
+    {
+      "guestName": "카엔뵤 린",
+      "foodPlans": [
+        { "foodName": "네코맘마", "extraIngredientNames": ["벌꿀"], "requiredFoodTagName": "단 맛" },
+        { "foodName": "네코맘마", "extraIngredientNames": ["매미 허물"], "requiredFoodTagName": "이상함" },
+        { "foodName": "네코맘마", "requiredFoodTagNames": ["수산물", "신선함"] },
+        { "foodName": "네코맘마", "extraIngredientNames": ["문어"], "requiredFoodTagName": "바다의 일미" },
+        { "foodName": "네코맘마", "extraIngredientOptions": [["월광초"], ["쌍연꽃"], ["우담바라"]], "requiredFoodTagName": "몽환적" }
+      ],
+      "beverageNames": ["과일 하이볼", "과일 사와", "치"]
+    },
+    {
+      "guestName": "레이우지 우츠호",
+      "foodPlans": [
+        { "foodName": "고깃국", "requiredFoodTagNames": ["육류", "따뜻함", "힘이 넘침"] },
+        { "foodName": "고깃국", "extraIngredientNames": ["고추"], "requiredFoodTagName": "매움" },
+        { "foodName": "고깃국", "extraIngredientNames": ["블랙솔트"], "requiredFoodTagName": "짠 맛" },
+        { "foodName": "고깃국", "extraIngredientNames": ["버터"], "requiredFoodTagName": "기름짐" }
+      ],
+      "beverageNames": ["네그로니", "카제하후리", "참새의 술"]
+    },
+    {
+      "guestName": "호쥬 누에",
+      "foodPlans": [
+        { "foodName": "풍뎅이 찐빵", "requiredFoodTagNames": ["신선함", "시그니처", "사진빨을 받음", "특산물", "날 것", "이상함"] },
+        { "foodName": "풍뎅이 찐빵", "extraIngredientOptions": [["돼지고기"], ["소고기"], ["멧돼지 고기"]], "requiredFoodTagName": "육류" },
+        { "foodName": "풍뎅이 찐빵", "extraIngredientNames": ["우담바라"], "requiredFoodTagName": "불가사의함" }
+      ],
+      "beverageNames": ["신의 보리삭", "겨울꿀술", "옥로"]
+    },
+    {
+      "guestName": "무라사 미나미츠",
+      "foodPlans": [
+        { "foodName": "곰 발바닥", "requiredFoodTagNames": ["힘이 넘침", "신선함", "고급", "육류"] },
+        { "foodName": "풍뎅이 찐빵", "requiredFoodTagNames": ["특산물", "배부름"] },
+        { "foodName": "풍뎅이 찐빵", "extraIngredientNames": ["블랙솔트"], "requiredFoodTagName": "짠 맛" }
+      ],
+      "beverageNames": ["텐구오도리", "과일 하이볼", "스칼렛 데블", "치", "참새의 술"]
+    },
+    {
+      "guestName": "타타라 코가사",
+      "foodPlans": [
+        { "foodName": "풍뎅이 찐빵", "requiredFoodTagNames": ["사진빨을 받음", "힘이 넘침", "이상함", "배부름"] },
+        { "foodName": "풍뎅이 찐빵", "extraIngredientNames": ["벌꿀"], "requiredFoodTagName": "단 맛" },
+        { "foodName": "풍뎅이 찐빵", "extraIngredientNames": ["우담바라"], "requiredFoodTagName": "불가사의함" },
+        { "foodName": "소고기 덮밥", "requiredFoodTagName": "가정식" }
+      ],
+      "beverageNames": ["매실주", "크림 스무디"]
+    },
+    {
+      "guestName": "모노노베노 후토",
+      "foodPlans": [
+        { "foodName": "카구야히메", "requiredFoodTagNames": ["담백함", "전설적", "일식"] },
+        { "foodName": "이천일류", "requiredFoodTagNames": ["고급", "산의 일미", "달아오름"] }
+      ],
+      "beverageNames": ["일월성", "\"평범한\" 건강차"]
+    },
+    {
+      "guestName": "곽청아",
+      "foodPlans": [
+        { "foodName": "은행 조림", "requiredFoodTagNames": ["채식", "중식"] },
+        { "foodName": "벚꽃 푸딩", "requiredFoodTagNames": ["단 맛", "작음", "특산물"] },
+        { "foodName": "벚꽃 푸딩", "extraIngredientOptions": [["월광초"], ["우담바라"]], "requiredFoodTagName": "불가사의함" },
+        { "foodName": "벚꽃 푸딩", "extraIngredientOptions": [["쌍연꽃"], ["우담바라"]], "requiredFoodTagName": "전설적" }
+      ],
+      "beverageNames": ["치", "코메이지 아이스크림"]
+    },
+    {
+      "guestName": "소가노 토지코",
+      "foodPlans": [
+        { "foodName": "구운 돼지고기 주먹밥", "extraIngredientNames": ["버터"], "requiredFoodTagNames": ["가정식", "일식", "배부름"] },
+        { "foodName": "일격☆필살", "requiredFoodTagNames": ["기름짐", "구이류", "힘이 넘침"] },
+        { "foodName": "일격☆필살", "extraIngredientOptions": [["칠성장어"], ["잣"], ["연밥"]], "requiredFoodTagName": "시그니처" }
+      ],
+      "beverageNames": ["초 ZUN 맥주", "과일 사와", "갓파더"]
+    },
+    {
+      "guestName": "메디슨 멜랑콜리",
+      "foodPlans": [
+        { "foodNames": ["케다마 삼색 아이스크림", "벚꽃 푸딩"], "extraIngredientOptions": [["월광초"], ["쌍연꽃"], ["우담바라"]], "requiredFoodTagName": "몽환적" },
+        { "foodNames": ["케다마 삼색 아이스크림", "벚꽃 푸딩"], "requiredFoodTagNames": ["단 맛", "시원함", "사진빨을 받음", "작음"] },
+        { "foodNames": ["케다마 삼색 아이스크림", "벚꽃 푸딩"], "extraIngredientNames": ["버섯"], "requiredFoodTagName": "균류" },
+        { "foodNames": ["케다마 삼색 아이스크림", "벚꽃 푸딩"], "extraIngredientOptions": [["잣"], ["연밥"]], "requiredFoodTagName": "시그니처" },
+        { "foodNames": ["케다마 삼색 아이스크림", "벚꽃 푸딩"], "extraIngredientNames": ["참죽"], "requiredFoodTagName": "독성" }
+      ],
+      "beverageNames": ["과일 사와", "케다마 레몬티"]
+    },
+    {
+      "guestName": "샤메이마루 아야",
+      "foodPlans": [
+        { "foodName": "모둠 튀김", "requiredFoodTagNames": ["일식", "술과 어울림", "시그니처", "가정식", "육류"] },
+        { "foodName": "모둠 튀김", "extraIngredientNames": ["은행"], "requiredFoodTagName": "사진빨을 받음" }
+      ],
+      "beverageNames": ["귀살주", "과일 사와", "텐구오도리", "아포가토", "커피", "케다마 레몬티"]
+    },
+    {
+      "guestName": "카자미 유카",
+      "foodPlans": [
+        { "foodName": "우담화 떡", "requiredFoodTagNames": ["몽환적", "불가사의함", "전설적", "고급"] },
+        { "foodName": "우담화 떡", "extraIngredientNames": ["크림"], "requiredFoodTagName": "양식" },
+        { "foodName": "잣떡", "extraIngredientNames": ["우담바라"], "requiredFoodTagNames": ["특산물", "담백함"] }
+      ],
+      "beverageNames": ["카제하후리", "모히토 방울탄", "과일 하이볼", "네그로니", "스칼렛 데블", "갓파더"]
+    },
+    {
+      "guestName": "키진 세이자",
+      "foodPlans": [
+        { "foodNames": ["고깃국", "생선찜"], "requiredFoodTagNames": ["힘이 넘침", "달아오름", "따뜻함"] },
+        { "foodNames": ["고깃국", "생선찜"], "extraIngredientNames": ["매미 허물"], "requiredFoodTagName": "이상함" },
+        { "foodNames": ["고깃국", "생선찜"], "extraIngredientNames": ["우담바라"], "requiredFoodTagName": "불가사의함" },
+        { "foodNames": ["고깃국", "생선찜"], "extraIngredientNames": ["버터"], "requiredFoodTagName": "기름짐" },
+        { "foodNames": ["고깃국", "생선찜"], "extraIngredientNames": ["무"], "requiredFoodTagName": "술과 어울림" }
+      ],
+      "beverageNames": ["신의 보리삭", "참새의 술"]
+    },
+    {
+      "guestName": "스쿠나 신묘마루",
+      "foodPlans": [
+        { "foodName": "이천일류", "extraIngredientOptions": [["쌍연꽃"], ["우담바라"]], "requiredFoodTagName": "전설적" },
+        { "foodName": "이천일류", "extraIngredientNames": ["벌꿀"], "requiredFoodTagName": "단 맛" },
+        { "foodName": "이천일류", "requiredFoodTagNames": ["달아오름", "문화적"] },
+        { "foodName": "앵화낙설", "requiredFoodTagNames": ["작음", "일식", "사진빨을 받음"] }
+      ],
+      "beverageNames": ["겨울꿀술", "치"]
+    },
+    {
+      "guestName": "이마이즈미 카게로",
+      "foodPlans": [
+        { "foodName": "순무 조각꽃", "extraIngredientNames": ["은행"], "requiredFoodTagName": "사진빨을 받음" },
+        { "foodName": "순무 조각꽃", "extraIngredientNames": ["얼음"], "requiredFoodTagName": "시원함" },
+        { "foodName": "구운 돼지고기 주먹밥", "extraIngredientNames": ["송로버섯"], "requiredFoodTagName": "산의 일미" },
+        { "foodName": "구운 돼지고기 주먹밥", "requiredFoodTagNames": ["육류", "가정식", "일식"] }
+      ],
+      "beverageNames": ["일월성"]
+    },
+    {
+      "guestName": "레이센",
+      "foodPlans": [
+        { "foodName": "벚꽃 푸딩", "requiredFoodTagNames": ["특산물", "단 맛", "작음", "중식"] },
+        { "foodName": "벚꽃 푸딩", "extraIngredientNames": ["문어"], "requiredFoodTagName": "바다의 일미" },
+        { "foodName": "벚꽃 푸딩", "extraIngredientNames": ["두부"], "requiredFoodTagName": "가정식" },
+        { "foodName": "벚꽃 푸딩", "extraIngredientNames": ["흑돼지 고기"], "requiredFoodTagName": "산의 일미" }
+      ],
+      "beverageNames": ["과일 사와", "신의 보리삭", "텐구오도리", "초 ZUN 맥주"]
+    },
+    {
+      "guestName": "와타츠키노 토요히메",
+      "foodPlans": [
+        { "foodName": "일곱 빛깔 양갱", "requiredFoodTagNames": ["단 맛", "과일맛", "고급", "문화적"] },
+        { "foodName": "일곱 빛깔 양갱", "extraIngredientNames": ["얼음"], "requiredFoodTagName": "시원함" },
+        { "foodName": "일곱 빛깔 양갱", "extraIngredientNames": ["해초"], "requiredFoodTagName": "채식" },
+        { "foodName": "백설", "requiredFoodTagName": "일식" }
+      ],
+      "beverageNames": ["다이긴죠", "갓파더", "텐구오도리"]
+    },
+    {
+      "guestName": "와타츠키노 요리히메",
+      "foodPlans": [
+        { "foodName": "연못 한 잔", "requiredFoodTagNames": ["전설적", "담백함", "문화적", "중식"] },
+        { "foodName": "연못 한 잔", "extraIngredientNames": ["연어"], "requiredFoodTagName": "고급" },
+        { "foodName": "연못 한 잔", "extraIngredientNames": ["매실"], "requiredFoodTagName": "작음" },
+        { "foodName": "절규하는 오뎅", "requiredFoodTagNames": ["따뜻함", "힘이 넘침"] }
+      ],
+      "beverageNames": ["신의 보리삭", "홍마관 홍차", "캇식스", "참새의 술"]
+    },
+    {
+      "guestName": "엘렌",
+      "foodPlans": [
+        { "foodName": "주먹밥", "extraIngredientNames": ["우담바라"], "requiredFoodTagName": "몽환적" },
+        { "foodName": "주먹밥", "requiredFoodTagNames": ["가정식", "배부름"] },
+        { "foodName": "주먹밥", "extraIngredientNames": ["크림"], "requiredFoodTagNames": ["양식", "단 맛"] },
+        { "foodName": "주먹밥", "extraIngredientNames": ["얼음"], "requiredFoodTagName": "시원함" }
+      ],
+      "beverageNames": ["겨울꿀술", "초 ZUN 맥주"]
+    },
+    {
+      "guestName": "미마",
+      "foodPlans": [
+        { "foodName": "고깃국", "extraIngredientNames": ["칠성장어"], "requiredFoodTagNames": ["신선함", "수산물"] },
+        { "foodName": "고깃국", "extraIngredientNames": ["매미 허물"], "requiredFoodTagName": "이상함" },
+        { "foodName": "고깃국", "requiredFoodTagNames": ["힘이 넘침", "산의 일미"] },
+        { "foodName": "고깃국", "extraIngredientNames": ["계란"], "requiredFoodTagName": "날 것" },
+        { "foodName": "고깃국", "extraIngredientNames": ["버섯"], "requiredFoodTagName": "균류" }
+      ],
+      "beverageNames": ["귀살주", "갓파더", "아카츠키", "불쥐의 웃옷", "치"]
+    },
+    {
+      "guestName": "루이즈",
+      "foodPlans": [
+        { "foodName": "성게회", "extraIngredientNames": ["크림"], "requiredFoodTagNames": ["양식", "단 맛"] },
+        { "foodName": "성게회", "requiredFoodTagNames": ["사진빨을 받음", "작음", "특산물"] },
+        { "foodName": "성게회", "extraIngredientOptions": [["송어"], ["칠성장어"], ["연어"], ["문어"]], "requiredFoodTagName": "수산물" }
+      ],
+      "beverageNames": ["카제하후리", "우주 맥주", "네그로니", "초 ZUN 맥주"]
+    }
+  ]
+}
