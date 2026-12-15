@@ -80,7 +80,7 @@
 ```text
 .
 ├── config/
-│   └── special_guest_guides.json   # 희귀 손님 12명 고정 공략표
+│   └── special_guest_guides.json   # 희귀 손님 전원 고정 공략표
 ├── docs/
 │   ├── patchnote.md                # 버전별 변경 이력
 │   ├── game-analysis.md            # 게임 내부 클래스·구조 분석 문서
